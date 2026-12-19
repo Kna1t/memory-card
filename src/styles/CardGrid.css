@@ -1,0 +1,28 @@
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+  grid-template-rows: repeat(2, 1fr);
+  margin: 44px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 250px;
+  width: 200px;
+
+  background-color: var(--card-surface);
+  box-shadow:
+    0 5px 12px rgba(0, 0, 0, 0.25),
+    0 -1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}

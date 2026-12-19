@@ -1,0 +1,32 @@
+.scoreboard {
+  display: flex;
+
+  justify-content: center;
+  gap: 100px;
+}
+
+.scoreboard__current-score {
+  padding: 10px 36px;
+  border-radius: 999px; /* повне заокруглення країв */
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1f1f1f;
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.12),
+    0 -1px 3px rgba(0, 0, 0, 0.05);
+
+  background-color: #ffc2c2;
+}
+
+.scoreboard__best-score {
+  padding: 10px 36px;
+  border-radius: 999px; /* повне заокруглення країв */
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #1f1f1f;
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.12),
+    0 -1px 3px rgba(0, 0, 0, 0.05);
+
+  background-color: #b8ffb8;
+}
